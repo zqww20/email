@@ -18,154 +18,219 @@
     /* Reset */
     body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
     table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
-    img { -ms-interpolation-mode: bicubic; border: 0; outline: none; text-decoration: none; }
+    img { -ms-interpolation-mode: bicubic; border: 0; outline: none; text-decoration: none; display: block; }
 
     body {
       margin: 0;
       padding: 0;
-      background-color: #f4f4f4;
+      background-color: #eef1f8;
       font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
     }
 
-    /* Responsive */
     @media only screen and (max-width: 600px) {
       .email-container { width: 100% !important; }
-      .stack { display: block !important; width: 100% !important; }
-      .hero-title { font-size: 28px !important; }
-      .btn { width: 100% !important; text-align: center !important; }
+      .hero-title { font-size: 26px !important; }
+      .stack-col { display: block !important; width: 100% !important; padding: 16px 0 !important; border: none !important; }
+      .btn { width: 80% !important; text-align: center !important; }
     }
   </style>
 </head>
 <body>
 
-<!-- Preheader (hidden preview text) -->
-<div style="display:none;font-size:1px;color:#f4f4f4;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;">
-  Recognize, reward, and celebrate your team with Awardly. &#8203;&nbsp;
+<!-- Hidden preheader -->
+<div style="display:none;font-size:1px;color:#eef1f8;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;">
+  Recognize your team in style — digital awards made effortless. &#8203;&nbsp;&#8203;&nbsp;
 </div>
 
-<!-- Email wrapper -->
-<table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#f4f4f4">
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#eef1f8">
   <tr>
-    <td align="center" style="padding: 32px 16px;">
+    <td align="center" style="padding: 36px 16px;">
 
-      <!-- Email container -->
-      <table class="email-container" role="presentation" width="600" cellspacing="0" cellpadding="0" border="0" style="max-width:600px; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 2px 12px rgba(0,0,0,0.08);">
+      <!-- Container -->
+      <table class="email-container" role="presentation" width="600" cellspacing="0" cellpadding="0" border="0"
+             style="max-width:600px; background:#ffffff; border-radius:16px; overflow:hidden; box-shadow:0 4px 20px rgba(30,55,153,0.10);">
 
-        <!-- Header / Logo bar -->
+        <!-- ── HEADER ── -->
         <tr>
-          <td align="center" bgcolor="#1a1a2e" style="padding: 28px 40px;">
-            <table role="presentation" cellspacing="0" cellpadding="0" border="0">
-              <tr>
-                <td>
-                  <!-- Trophy icon inline SVG -->
-                  <span style="display:inline-block; vertical-align:middle; margin-right:10px;">
-                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M16 22c-5.523 0-10-4.477-10-10V4h20v8c0 5.523-4.477 10-10 10z" fill="#f5c518"/>
-                      <rect x="13" y="22" width="6" height="4" rx="1" fill="#f5c518"/>
-                      <rect x="10" y="26" width="12" height="2.5" rx="1.25" fill="#f5c518"/>
-                      <path d="M6 4H2v4a4 4 0 004 4V4zM26 4h4v4a4 4 0 01-4 4V4z" fill="#e6b800"/>
-                    </svg>
-                  </span>
-                  <span style="font-size:26px; font-weight:800; color:#ffffff; vertical-align:middle; letter-spacing:-0.5px;">award<span style="color:#f5c518;">ly</span></span>
-                </td>
-              </tr>
-            </table>
-          </td>
-        </tr>
-
-        <!-- Hero section -->
-        <tr>
-          <td align="center" bgcolor="#1a1a2e" style="padding: 0 40px 48px;">
-            <h1 class="hero-title" style="margin:0 0 16px; font-size:36px; font-weight:800; color:#ffffff; line-height:1.2; letter-spacing:-0.5px;">
-              Celebrate Your<br/><span style="color:#f5c518;">Top Performers</span>
-            </h1>
-            <p style="margin:0 0 32px; font-size:17px; color:#a0a8c0; line-height:1.6; max-width:460px;">
-              Awardly makes it effortless to recognize achievements, send digital awards, and build a culture your team is proud of.
-            </p>
-            <a href="https://awardly.ca" class="btn" style="display:inline-block; background:#f5c518; color:#1a1a2e; font-size:16px; font-weight:700; text-decoration:none; padding:15px 36px; border-radius:8px; letter-spacing:0.3px;">
-              Start Recognizing &rarr;
-            </a>
-          </td>
-        </tr>
-
-        <!-- Divider wave accent -->
-        <tr>
-          <td bgcolor="#f8f9fb" style="padding:0;">
-            <svg viewBox="0 0 600 40" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="display:block; width:100%; height:40px;">
-              <path d="M0,0 C150,40 450,0 600,30 L600,0 Z" fill="#1a1a2e"/>
+          <td align="center" bgcolor="#ffffff" style="padding: 32px 40px 24px;">
+            <!-- Inline SVG logo matching actual Awardly brand -->
+            <svg width="180" height="58" viewBox="0 0 360 116" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Awardly">
+              <!-- Cyan swoosh accent above the "d" -->
+              <path d="M196 8 C210 0, 248 2, 258 22" stroke="#29C5F6" stroke-width="14" stroke-linecap="round" fill="none"/>
+              <!-- Wordmark: "awardly" in navy -->
+              <text x="0" y="98" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-size="88" font-weight="800" fill="#253494" letter-spacing="-2">awardly</text>
             </svg>
           </td>
         </tr>
 
-        <!-- 3 feature columns -->
+        <!-- ── HERO ── -->
         <tr>
-          <td bgcolor="#f8f9fb" style="padding: 40px 40px 48px;">
-            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+          <td align="center" bgcolor="#253494"
+              style="padding: 48px 48px 56px; background: linear-gradient(135deg, #1e3a8a 0%, #253494 60%, #2d4fc4 100%);">
+            <!-- Decorative swoosh element -->
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
               <tr>
-                <!-- Feature 1 -->
-                <td class="stack" align="center" valign="top" width="33%" style="padding: 0 10px 24px;">
-                  <div style="font-size:36px; margin-bottom:12px;">🏆</div>
-                  <h3 style="margin:0 0 8px; font-size:15px; font-weight:700; color:#1a1a2e;">Digital Awards</h3>
-                  <p style="margin:0; font-size:13px; color:#6b7280; line-height:1.6;">
-                    Send beautiful, branded award certificates in seconds.
-                  </p>
+                <td align="center" style="padding-bottom:28px;">
+                  <svg width="60" height="24" viewBox="0 0 120 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 40 C30 4, 90 4, 116 40" stroke="#29C5F6" stroke-width="12" stroke-linecap="round" fill="none"/>
+                  </svg>
                 </td>
-                <!-- Feature 2 -->
-                <td class="stack" align="center" valign="top" width="33%" style="padding: 0 10px 24px; border-left:1px solid #e5e7eb; border-right:1px solid #e5e7eb;">
-                  <div style="font-size:36px; margin-bottom:12px;">⭐</div>
-                  <h3 style="margin:0 0 8px; font-size:15px; font-weight:700; color:#1a1a2e;">Peer Recognition</h3>
-                  <p style="margin:0; font-size:13px; color:#6b7280; line-height:1.6;">
-                    Empower your whole team to celebrate each other.
+              </tr>
+              <tr>
+                <td align="center">
+                  <h1 class="hero-title"
+                      style="margin:0 0 18px; font-size:34px; font-weight:800; color:#ffffff; line-height:1.25; letter-spacing:-0.5px;">
+                    Make Recognition<br/>
+                    <span style="color:#29C5F6;">Mean Something</span>
+                  </h1>
+                  <p style="margin:0 0 36px; font-size:16px; color:#aab8e8; line-height:1.7; max-width:440px;">
+                    Awardly helps Canadian teams celebrate wins, send digital awards, and build a culture where everyone feels valued.
                   </p>
-                </td>
-                <!-- Feature 3 -->
-                <td class="stack" align="center" valign="top" width="33%" style="padding: 0 10px 24px;">
-                  <div style="font-size:36px; margin-bottom:12px;">📊</div>
-                  <h3 style="margin:0 0 8px; font-size:15px; font-weight:700; color:#1a1a2e;">Insights & Reports</h3>
-                  <p style="margin:0; font-size:13px; color:#6b7280; line-height:1.6;">
-                    Track recognition trends and employee engagement.
-                  </p>
+                  <a href="https://awardly.ca" class="btn"
+                     style="display:inline-block; background:#29C5F6; color:#ffffff; font-size:16px; font-weight:700;
+                            text-decoration:none; padding:16px 40px; border-radius:50px; letter-spacing:0.2px;
+                            box-shadow:0 4px 16px rgba(41,197,246,0.35);">
+                    Get Started Free &rarr;
+                  </a>
                 </td>
               </tr>
             </table>
           </td>
         </tr>
 
-        <!-- CTA Banner -->
+        <!-- ── WAVE DIVIDER ── -->
         <tr>
-          <td align="center" bgcolor="#fff8e1" style="padding: 36px 40px; border-top: 2px solid #f5c518;">
-            <p style="margin:0 0 6px; font-size:13px; font-weight:700; color:#b45309; text-transform:uppercase; letter-spacing:1px;">Limited Time Offer</p>
-            <h2 style="margin:0 0 12px; font-size:24px; font-weight:800; color:#1a1a2e;">3 Months Free on Any Plan</h2>
-            <p style="margin:0 0 24px; font-size:15px; color:#6b7280;">No credit card required. Cancel anytime.</p>
-            <a href="https://awardly.ca" style="display:inline-block; background:#1a1a2e; color:#f5c518; font-size:15px; font-weight:700; text-decoration:none; padding:14px 32px; border-radius:8px;">
+          <td bgcolor="#f7f9ff" style="padding:0; line-height:0;">
+            <svg viewBox="0 0 600 48" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"
+                 style="display:block; width:100%; height:48px;">
+              <path d="M0,0 C120,48 480,0 600,36 L600,0 Z" fill="#253494"/>
+            </svg>
+          </td>
+        </tr>
+
+        <!-- ── 3 FEATURES ── -->
+        <tr>
+          <td bgcolor="#f7f9ff" style="padding: 8px 32px 48px;">
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+              <tr>
+
+                <td class="stack-col" align="center" valign="top" width="33%"
+                    style="padding: 8px 12px;">
+                  <div style="background:#ffffff; border-radius:12px; padding:28px 20px;
+                               box-shadow:0 2px 12px rgba(37,52,148,0.08); height:100%;">
+                    <div style="width:52px; height:52px; background:#e8f0fe; border-radius:12px;
+                                margin:0 auto 16px; line-height:52px; text-align:center; font-size:26px;">
+                      🏆
+                    </div>
+                    <h3 style="margin:0 0 8px; font-size:15px; font-weight:700; color:#253494;">Digital Awards</h3>
+                    <p style="margin:0; font-size:13px; color:#6b7280; line-height:1.6;">
+                      Beautiful, branded certificates delivered instantly — no printing required.
+                    </p>
+                  </div>
+                </td>
+
+                <td class="stack-col" align="center" valign="top" width="33%"
+                    style="padding: 8px 12px;">
+                  <div style="background:#ffffff; border-radius:12px; padding:28px 20px;
+                               box-shadow:0 2px 12px rgba(37,52,148,0.08); height:100%;">
+                    <div style="width:52px; height:52px; background:#e0f9ff; border-radius:12px;
+                                margin:0 auto 16px; line-height:52px; text-align:center; font-size:26px;">
+                      ⭐
+                    </div>
+                    <h3 style="margin:0 0 8px; font-size:15px; font-weight:700; color:#253494;">Peer Recognition</h3>
+                    <p style="margin:0; font-size:13px; color:#6b7280; line-height:1.6;">
+                      Let your whole team celebrate each other — not just top-down.
+                    </p>
+                  </div>
+                </td>
+
+                <td class="stack-col" align="center" valign="top" width="33%"
+                    style="padding: 8px 12px;">
+                  <div style="background:#ffffff; border-radius:12px; padding:28px 20px;
+                               box-shadow:0 2px 12px rgba(37,52,148,0.08); height:100%;">
+                    <div style="width:52px; height:52px; background:#e8f0fe; border-radius:12px;
+                                margin:0 auto 16px; line-height:52px; text-align:center; font-size:26px;">
+                      📊
+                    </div>
+                    <h3 style="margin:0 0 8px; font-size:15px; font-weight:700; color:#253494;">Engagement Insights</h3>
+                    <p style="margin:0; font-size:13px; color:#6b7280; line-height:1.6;">
+                      Track recognition trends and see what motivates your team.
+                    </p>
+                  </div>
+                </td>
+
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- ── TESTIMONIAL / SOCIAL PROOF ── -->
+        <tr>
+          <td align="center" bgcolor="#ffffff" style="padding: 40px 48px;">
+            <div style="border-left:4px solid #29C5F6; padding:4px 0 4px 20px; text-align:left; max-width:460px; margin:0 auto;">
+              <p style="margin:0 0 12px; font-size:16px; color:#374151; line-height:1.7; font-style:italic;">
+                &ldquo;Awardly transformed how we celebrate milestones. Our team engagement scores went up 40% in 3 months.&rdquo;
+              </p>
+              <p style="margin:0; font-size:13px; font-weight:700; color:#253494;">
+                Sarah M. &mdash; <span style="font-weight:400; color:#6b7280;">HR Director, TechCo Canada</span>
+              </p>
+            </div>
+          </td>
+        </tr>
+
+        <!-- ── CTA BANNER ── -->
+        <tr>
+          <td align="center"
+              style="padding: 40px 48px; background: linear-gradient(135deg, #e8f0fe, #e0f9ff);">
+            <p style="margin:0 0 6px; font-size:12px; font-weight:700; color:#253494;
+                       text-transform:uppercase; letter-spacing:1.5px;">
+              Limited Offer
+            </p>
+            <h2 style="margin:0 0 12px; font-size:26px; font-weight:800; color:#1e3a8a; letter-spacing:-0.3px;">
+              3 Months Free on Any Plan
+            </h2>
+            <p style="margin:0 0 28px; font-size:15px; color:#4b5563; line-height:1.6;">
+              No credit card required &middot; Cancel anytime &middot; Canadian-made
+            </p>
+            <a href="https://awardly.ca"
+               style="display:inline-block; background:#253494; color:#ffffff; font-size:15px; font-weight:700;
+                      text-decoration:none; padding:15px 36px; border-radius:50px;
+                      box-shadow:0 4px 16px rgba(37,52,148,0.25);">
               Claim Your Free Trial
             </a>
           </td>
         </tr>
 
-        <!-- Footer -->
+        <!-- ── FOOTER ── -->
         <tr>
-          <td align="center" bgcolor="#1a1a2e" style="padding: 32px 40px;">
-            <p style="margin:0 0 12px; font-size:13px; color:#a0a8c0;">
-              <a href="https://awardly.ca" style="color:#f5c518; text-decoration:none; font-weight:600;">awardly.ca</a>
-              &nbsp;&bull;&nbsp;
-              <a href="https://awardly.ca/privacy" style="color:#a0a8c0; text-decoration:none;">Privacy Policy</a>
-              &nbsp;&bull;&nbsp;
-              <a href="https://awardly.ca/unsubscribe" style="color:#a0a8c0; text-decoration:none;">Unsubscribe</a>
+          <td align="center" bgcolor="#1e3a8a" style="padding: 32px 40px;">
+            <!-- Mini logo in footer -->
+            <p style="margin:0 0 16px;">
+              <svg width="90" height="28" viewBox="0 0 360 116" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M196 8 C210 0, 248 2, 258 22" stroke="#29C5F6" stroke-width="14" stroke-linecap="round" fill="none"/>
+                <text x="0" y="98" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-size="88" font-weight="800" fill="#ffffff" letter-spacing="-2">awardly</text>
+              </svg>
             </p>
-            <p style="margin:0; font-size:12px; color:#5a6280;">
-              &copy; 2026 Awardly Inc. &mdash; Celebrating teams across Canada.
+            <p style="margin:0 0 12px; font-size:13px; color:#93aee8;">
+              <a href="https://awardly.ca" style="color:#29C5F6; text-decoration:none; font-weight:600;">awardly.ca</a>
+              &nbsp;&bull;&nbsp;
+              <a href="https://awardly.ca/privacy" style="color:#93aee8; text-decoration:none;">Privacy</a>
+              &nbsp;&bull;&nbsp;
+              <a href="https://awardly.ca/unsubscribe" style="color:#93aee8; text-decoration:none;">Unsubscribe</a>
+            </p>
+            <p style="margin:0; font-size:12px; color:#5a78c0; line-height:1.6;">
+              &copy; 2026 Awardly Inc. &mdash; Proudly Canadian 🍁<br/>
+              You're receiving this because you signed up at awardly.ca.
             </p>
           </td>
         </tr>
 
       </table>
-      <!-- /Email container -->
+      <!-- /Container -->
 
     </td>
   </tr>
 </table>
-<!-- /Email wrapper -->
 
 </body>
 </html>
